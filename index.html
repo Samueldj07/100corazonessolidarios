@@ -346,9 +346,10 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
         <div class="two">
           <div><label for="nombre">Nombre</label><input id="nombre" autocomplete="name" required></div>
           <div><label for="pueblo">Pueblo o parroquia</label><input id="pueblo"></div>
-          <div><label for="email">Correo electrónico</label><input id="email" type="email" autocomplete="email" required></div>
-          <div><label for="tel">Teléfono / WhatsApp</label><input id="tel" type="tel" autocomplete="tel" required></div>
+          <div><label for="email">Correo electrónico</label><input id="email" type="email" autocomplete="email" aria-describedby="contactNote"></div>
+          <div><label for="tel">Teléfono / WhatsApp</label><input id="tel" type="tel" autocomplete="tel" aria-describedby="contactNote"></div>
         </div>
+        <p class="note" id="contactNote" style="margin:8px 0 0">Escribe tu teléfono o tu correo: con uno de los dos basta para enviarte tu recibo.</p>
       </fieldset>
 
       <fieldset>
@@ -572,8 +573,9 @@ $("f").addEventListener("submit", e => {
   const metodo = $("f").querySelector("input[name=metodo]:checked").value;
   let msg = "";
   if (!val("nombre")) msg = "Escribe tu nombre.";
-  else if (!/^\S+@\S+\.\S+$/.test(val("email"))) msg = "Revisa tu correo electrónico.";
-  else if (val("tel").replace(/\D/g, "").length < 10) msg = "Escribe un teléfono de 10 dígitos.";
+  else if (!val("email") && !val("tel")) msg = "Escribe tu teléfono o tu correo electrónico para poder enviarte tu recibo.";
+  else if (val("email") && !/^\S+@\S+\.\S+$/.test(val("email"))) msg = "Revisa tu correo electrónico.";
+  else if (val("tel") && val("tel").replace(/\D/g, "").length < 10) msg = "Escribe un teléfono de 10 dígitos.";
   else if (!monto || monto < 5) msg = "Indica una cantidad de al menos $5.";
   else if (!$("contacto").checked) msg = "Marca la autorización de contacto para que podamos confirmar tu compromiso.";
   $("err").textContent = msg;
@@ -593,7 +595,7 @@ $("f").addEventListener("submit", e => {
     CONFIG.direccion ? "Envíalo a " + CONFIG.direccion + " o entrégalo a nuestros representantes." : "Entrégalo a nuestros representantes; te enviaremos la dirección postal.",
     "Envíanos este compromiso por WhatsApp o correo para registrarte y confirmar tu recibo."
   ] : metodo === "efectivo" ? [
-    "Pon " + money(monto) + " en un sobre y escribe en él: 100 Corazones, " + val("nombre") + ", " + val("tel") + " y tu código " + code + ".",
+    "Pon " + money(monto) + " en un sobre y escribe en él: 100 Corazones, " + val("nombre") + ", " + (val("tel") || val("email")) + " y tu código " + code + ".",
     "Entrégalo en persona en SFM Charities o en la Parroquia Nuestra Señora del Pilar. Si lo envías por correo a PO Box 21358, San Juan, PR 00928-1358, avísanos por WhatsApp ese día (por correo es más seguro un cheque o giro postal).",
     "Envíanos este compromiso por WhatsApp o correo; te confirmamos con tu recibo cuando lo recibamos."
   ] : metodo === "linea" ? [
@@ -610,7 +612,7 @@ $("f").addEventListener("submit", e => {
   [...$("next").children].forEach((li, i) => li.textContent = pasos[i]);
 
   resumen = "100 Corazones Solidarios\nCódigo: " + code + "\nNombre: " + val("nombre") + "\nPueblo/parroquia: " + (val("pueblo") || "—") +
-    "\nCorreo: " + val("email") + "\nTeléfono: " + val("tel") + "\nAportación: " + que +
+    "\nCorreo: " + (val("email") || "—") + "\nTeléfono: " + (val("tel") || "—") + "\nAportación: " + que +
     "\nMétodo: " + ({linea: "En línea (ACH/tarjeta)", ath: "ATH Móvil", cheque: "Cheque", efectivo: "Efectivo en sobre", info: "Quiere información"})[metodo] +
     (val("honor") ? "\nDedicado a: " + val("honor") : "") + (val("msg") ? "\nMensaje: " + val("msg") : "") +
     "\nAutoriza contacto: Sí";
@@ -618,7 +620,7 @@ $("f").addEventListener("submit", e => {
   const pay = $("payBtn"), link = mensual ? CONFIG.enlacePagoMensual : CONFIG.enlacePagoUnico;
   if (metodo === "ath") { pay.hidden = false; pay.href = ATH_LINK; pay.textContent = "Abrir ATH Móvil"; pay.style.opacity = 1; }
   else if (metodo !== "linea") pay.hidden = true;
-  else if (link) { pay.hidden = false; pay.href = link + "?client_reference_id=" + encodeURIComponent(code) + "&prefilled_email=" + encodeURIComponent(val("email")); }
+  else if (link) { pay.hidden = false; pay.href = link + "?client_reference_id=" + encodeURIComponent(code) + (val("email") ? "&prefilled_email=" + encodeURIComponent(val("email")) : ""); }
   else { pay.hidden = false; pay.removeAttribute("href"); pay.textContent = "Enlace de pago próximamente"; pay.style.opacity = .6; }
   const wa = $("waBtn");
   if (CONFIG.whatsapp) wa.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(resumen);
