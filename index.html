@@ -98,7 +98,7 @@ textarea{min-height:84px;resize:vertical}
 .ticket{background:var(--card);border:2px dashed var(--rose);border-radius:22px;padding:clamp(20px,3vw,32px)}
 .ticket .code{font-family:"Young Serif",serif;font-size:30px;color:var(--rose2)}
 .ticket ol{padding-left:20px}.ticket li{margin-bottom:8px}
-.chq{background:var(--tint);border-radius:18px;padding:20px;display:grid;gap:4px;font-size:16px}
+.chq{background:var(--tint);border-radius:18px;padding:20px;display:grid;gap:4px;font-size:16px;align-content:start}
 .chq span{color:var(--soft);font-size:14px}
 .steps{counter-reset:s;display:grid;gap:14px;padding:0;list-style:none;margin:24px 0 0}
 .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
@@ -201,7 +201,7 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
   <a href="#donar">Cómo donar</a>
   <a href="#modalidades">Modalidades</a>
   <a href="#unete">Únete</a>
-  <a href="#cheque">Por cheque</a>
+  <a href="#cheque">Cheque o efectivo</a>
   <a href="#compromiso">Nuestro compromiso</a>
   <a href="#preguntas">Preguntas</a>
   <a href="https://wa.me/19392540736" rel="noopener">WhatsApp</a>
@@ -307,7 +307,7 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
       <div class="otherways">
         <div><b>En línea con ACH o tarjeta</b><p>La mejor opción para tu aporte mensual: el retiro se repite solo y te llega el recibo.</p></div>
         <div><b>Cheque</b><p>A nombre de SFM Charities, por correo a PO Box 21358, San Juan, PR 00928-1358. <a href="#cheque">Ver instrucciones</a>.</p></div>
-        <div><b>En la misa</b><p>Entrega tu tarjeta de compromiso o tu cheque a los representantes de SFM Charities.</p></div>
+        <div><b>Efectivo en un sobre</b><p>Entrégalo en persona en SFM Charities o en la Parroquia Nuestra Señora del Pilar, o envíalo al PO Box. <a href="#cheque">Ver instrucciones</a>.</p></div>
       </div>
     </div>
   </div>
@@ -369,6 +369,7 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
           <label><input type="radio" name="metodo" value="linea" checked><span><b>En línea (ACH o tarjeta)</b><small>Te llevamos a la página de pago segura. Si es mensual, el retiro se repite solo.</small></span></label>
           <label><input type="radio" name="metodo" value="ath"><span><b>ATH Móvil</b><small>Envía tu aporte a /SFMCharities. Si es mensual, te enviamos un recordatorio cada mes.</small></span></label>
           <label><input type="radio" name="metodo" value="cheque"><span><b>Cheque</b><small>Uno solo, cada mes o varios posfechados. Te confirmamos cada uno con su recibo.</small></span></label>
+          <label><input type="radio" name="metodo" value="efectivo"><span><b>Efectivo en un sobre</b><small>Entrégalo en SFM Charities o en la Parroquia del Pilar, o envíalo al PO Box. Te confirmamos con tu recibo.</small></span></label>
           <label><input type="radio" name="metodo" value="info"><span><b>Aún no sé: quiero recibir información</b><small>Sobre los mecanismos de donación mensual. Te contactamos.</small></span></label>
         </div>
         <div class="safe" role="note">Este formulario <b>nunca</b> te pide números de cuenta bancaria ni de tarjeta. Esos datos solo se entran en la página segura del procesador de pagos.</div>
@@ -409,16 +410,26 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
 
 <section class="band" id="cheque">
   <div class="narrow">
-    <h2>Si prefieres cheque</h2>
-    <div class="chq">
-      <span>Páguese a la orden de</span><b>SFM Charities</b>
-      <span style="margin-top:8px">En la nota (memo)</span><b>100 Corazones · tu código de donante</b>
-      <span style="margin-top:8px">Envíalo por correo a</span><b id="dir"></b>
+    <h2>Si prefieres cheque o efectivo</h2>
+    <div class="two-up" style="margin-top:18px">
+      <div class="chq">
+        <h3 style="margin:0 0 6px">Cheque</h3>
+        <span>Páguese a la orden de</span><b>SFM Charities</b>
+        <span style="margin-top:8px">En la nota (memo)</span><b>100 Corazones · tu código de donante</b>
+        <span style="margin-top:8px">Envíalo por correo a</span><b id="dir"></b>
+      </div>
+      <div class="chq">
+        <h3 style="margin:0 0 6px">Efectivo en un sobre</h3>
+        <span>Escribe en el sobre</span><b>100 Corazones · tu nombre y teléfono</b>
+        <span style="margin-top:8px">Entrégalo en persona en</span><b>SFM Charities o la Parroquia Nuestra Señora del Pilar</b>
+        <span style="margin-top:8px">O envíalo por correo a</span><b>PO Box 21358, San Juan, PR&nbsp;00928&#8209;1358</b>
+      </div>
     </div>
+    <p class="safe" style="margin-top:16px">Por correo te recomendamos cheque o giro postal: si un sobre con efectivo se pierde, no hay forma de rastrearlo. Si envías efectivo, escríbenos por WhatsApp al 939-254-0736 el día que lo envíes para estar pendientes.</p>
     <ol class="steps">
-      <li><div><b>Escribe tu cheque.</b>Por tu donativo de Navidad o tu aporte mensual. Si prefieres, entrega 3, 6 o 12 cheques posfechados de una vez.</div></li>
-      <li><div><b>Envíalo por correo a nuestro PO Box.</b>PO Box 21358, San Juan, PR 00928-1358. También puedes entregarlo a los representantes de SFM Charities al final de la misa.</div></li>
-      <li><div><b>Te confirmamos con tu recibo.</b>Por correo o WhatsApp, el mismo día que lo depositamos.</div></li>
+      <li><div><b>Prepara tu cheque o tu sobre.</b>Por tu donativo de Navidad o tu aporte mensual. Con cheque, si prefieres, entrega 3, 6 o 12 cheques posfechados de una vez.</div></li>
+      <li><div><b>Entrégalo o envíalo.</b>En persona en SFM Charities o en la Parroquia Nuestra Señora del Pilar (también a nuestros representantes al final de la misa), o por correo a PO Box 21358, San Juan, PR 00928-1358.</div></li>
+      <li><div><b>Te confirmamos con tu recibo.</b>Por WhatsApp o correo, el mismo día que lo recibimos.</div></li>
     </ol>
   </div>
 </section>
@@ -474,7 +485,7 @@ const CONFIG = {
   enlacePagoUnico: "https://donate.stripe.com/3cIcN7eAG6BygjDbszeQM01",     // enlace de pago para donativo único
   whatsapp: "19392540736",            // número con código de país, solo dígitos. Ej: 17875551234
   email: "100corazonasolidarios@sfmcharities.org",               // correo del equipo de donantes
-  direccion: "PO Box 21358, San Juan, PR 00928-1358",           // dirección postal para cheques
+  direccion: "PO Box 21358, San Juan, PR\u00a000928\u20111358",           // dirección postal para cheques
   urlPagina: "https://www.100corazonessolidarios.com"            // enlace público de esta página (para compartir)
 };
 /* ================================================================= */
@@ -581,6 +592,10 @@ $("f").addEventListener("submit", e => {
     "Escribe tu cheque por " + money(monto) + " a nombre de SFM Charities, con " + code + " en la nota.",
     CONFIG.direccion ? "Envíalo a " + CONFIG.direccion + " o entrégalo a nuestros representantes." : "Entrégalo a nuestros representantes; te enviaremos la dirección postal.",
     "Envíanos este compromiso por WhatsApp o correo para registrarte y confirmar tu recibo."
+  ] : metodo === "efectivo" ? [
+    "Pon " + money(monto) + " en un sobre y escribe en él: 100 Corazones, " + val("nombre") + ", " + val("tel") + " y tu código " + code + ".",
+    "Entrégalo en persona en SFM Charities o en la Parroquia Nuestra Señora del Pilar. Si lo envías por correo a PO Box 21358, San Juan, PR 00928-1358, avísanos por WhatsApp ese día (por correo es más seguro un cheque o giro postal).",
+    "Envíanos este compromiso por WhatsApp o correo; te confirmamos con tu recibo cuando lo recibamos."
   ] : metodo === "linea" ? [
     mensual ? "Pulsa \"Ir a la página de pago\". Allí cada corazón es $10 al mes: ajusta la cantidad a " + Math.max(1, Math.round(monto / 10)) + " (" + money(Math.max(1, Math.round(monto / 10)) * 10) + " al mes)."
             : "Pulsa \"Ir a la página de pago\" y escribe " + money(monto) + " como cantidad del donativo.",
@@ -588,7 +603,7 @@ $("f").addEventListener("submit", e => {
     "Envíanos este compromiso por WhatsApp o correo; te confirmamos con tu recibo."
   ] : [
     "Envíanos este compromiso por WhatsApp o correo.",
-    "El equipo te explicará las opciones de donación mensual: ACH, tarjeta o cheques.",
+    "El equipo te explicará las opciones de donación: ACH, tarjeta, ATH Móvil, cheque o efectivo.",
     "Tú decides; nada se cobra hasta que lo autorices."
   ];
   $("next").innerHTML = pasos.map(() => "<li></li>").join("");
@@ -596,7 +611,7 @@ $("f").addEventListener("submit", e => {
 
   resumen = "100 Corazones Solidarios\nCódigo: " + code + "\nNombre: " + val("nombre") + "\nPueblo/parroquia: " + (val("pueblo") || "—") +
     "\nCorreo: " + val("email") + "\nTeléfono: " + val("tel") + "\nAportación: " + que +
-    "\nMétodo: " + ({linea: "En línea (ACH/tarjeta)", ath: "ATH Móvil", cheque: "Cheque", info: "Quiere información"})[metodo] +
+    "\nMétodo: " + ({linea: "En línea (ACH/tarjeta)", ath: "ATH Móvil", cheque: "Cheque", efectivo: "Efectivo en sobre", info: "Quiere información"})[metodo] +
     (val("honor") ? "\nDedicado a: " + val("honor") : "") + (val("msg") ? "\nMensaje: " + val("msg") : "") +
     "\nAutoriza contacto: Sí";
 
