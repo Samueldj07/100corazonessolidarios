@@ -34,7 +34,6 @@ nav a:hover{opacity:1;text-decoration:underline}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero .sub{font-family:"Young Serif",serif;font-size:clamp(20px,2.2vw,24px);color:#ffd1dc;margin-bottom:14px}
 .hero p.lede{font-size:18px;color:#ffe3ea;max-width:31em}
-.tag{display:inline-block;background:#ffffff1f;border:1px solid #ffffff38;border-radius:99px;padding:4px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
 .board{background:#ffffff10;border:1px solid #ffffff26;border-radius:22px;padding:clamp(14px,2.4vw,26px)}
 .grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(4px,.8vw,9px)}
 .grid svg{width:100%;height:auto;display:block}
@@ -50,7 +49,7 @@ nav a:hover{opacity:1;text-decoration:underline}
 .key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .deadline{margin-top:14px;font-size:14px;background:#ffffff14;border-radius:12px;padding:8px 12px;color:#fff}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;border:0;font:800 16px "Nunito Sans",sans-serif;cursor:pointer;text-decoration:none}
-.btn.rose{background:var(--rose);color:#fff}.btn.rose:hover{background:#d93a5d}
+.btn.rose{background:#d6335a;color:#fff}.btn.rose:hover{background:#b8264a}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
 .btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.tiers button:focus-visible{outline:3px solid #ffb4c5;outline-offset:2px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
@@ -58,8 +57,6 @@ nav a:hover{opacity:1;text-decoration:underline}
 .pcard{border-radius:22px;padding:clamp(20px,3vw,32px)}
 .pcard.urg{background:var(--wine);color:#fff}.pcard.urg p{color:#ffe3ea}
 .pcard.perm{background:var(--tint)}
-.pcard .lbl{font-weight:800;font-size:14px;margin-bottom:8px;display:block}
-.pcard.urg .lbl{color:#ffb4c5}.pcard.perm .lbl{color:var(--rose2)}
 .power{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
 .power div{border-top:3px solid var(--rose);padding-top:14px}
 .power .big{color:var(--rose2);margin-bottom:6px}
@@ -71,7 +68,7 @@ nav a:hover{opacity:1;text-decoration:underline}
 .tiers button{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px 12px;text-align:center;cursor:pointer;color:var(--ink);font:inherit;display:grid;gap:4px;justify-items:center}
 .tiers button:hover{border-color:var(--rose)}
 .tiers svg{width:30px;height:auto}.tiers path{fill:var(--rose)}
-.tiers b{font-family:"Young Serif",serif;font-weight:400;font-size:17px;line-height:1.15}
+.tiers b{font-family:"Young Serif",serif;font-weight:400;font-size:17px;line-height:1.15;min-height:2.3em;display:grid;place-items:center;text-wrap:balance}
 .tiers .m{font-weight:800;font-size:20px}.tiers small{color:var(--soft);font-size:13px}
 form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px);box-shadow:0 18px 50px -30px #5e103060}
 fieldset{border:0;padding:0;margin:0 0 24px}
@@ -118,7 +115,7 @@ details p{margin:10px 0 0;color:var(--soft)}
 .ath{background:#fff;color:#212f51;border:2px solid #f57f0b;border-radius:22px;padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:22px;align-items:center}
 .ath img{width:100%;height:auto;display:block;border-radius:6px}
 .ath h3{color:#212f51}.ath .handle{font-weight:800;font-size:22px;color:#e85d04}
-.ath p{color:#4a5672;margin:.3em 0 .8em}.ath .btn.rose{background:#f57f0b}.ath .btn.rose:hover{background:#e06d00}
+.ath p{color:#4a5672;margin:.3em 0 .8em}.ath .btn.rose{background:#c2410c}.ath .btn.rose:hover{background:#9a3412}
 .otherways{display:grid;gap:14px}
 .otherways div{background:var(--card);border-radius:18px;padding:18px 20px}
 .otherways b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:19px}
@@ -151,7 +148,7 @@ details p{margin:10px 0 0;color:var(--soft)}
 .s-why{margin:0;font-size:1.45cqw;line-height:1.3;color:#2a0f19}
 .s-why b{color:#b81f35}
 .s-perm{margin:0;background:#1d6b3a;color:#fff;font-size:1.3cqw;line-height:1.3;padding:.8cqw 1.3cqw;border-radius:1cqw}
-.s-perm b{color:#f2c14e}
+.s-perm b{color:#ffe08a}
 .s-pics{position:relative;padding:2.6cqw 3cqw .6cqw 1cqw}
 .s-pics img{position:absolute;object-fit:cover;border-radius:1.4cqw;box-shadow:0 1.2cqw 2.6cqw -1.2cqw #3d0a1f99;border:.45cqw solid #fff}
 .p-main{left:1cqw;right:3cqw;top:2.6cqw;height:46%;width:calc(100% - 4cqw)}
@@ -182,6 +179,17 @@ details p{margin:10px 0 0;color:var(--soft)}
  .s-foot{flex-direction:column;align-items:flex-start;gap:4px;padding:12px 20px 20px}.s-love{font-size:20px}.s-parish{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){.slidebox,.down span{animation:none}}
+.h1{font-size:clamp(38px,5.6vw,58px)}
+::selection{background:#ee4d6f;color:#fff}
+input,textarea{caret-color:var(--rose)}
+.big,.amt button,.tiers .m,.power .big{font-variant-numeric:tabular-nums lining-nums}
+.hi{width:.8em;height:.8em;fill:currentColor;vertical-align:-.05em}
+.ai{width:16px;height:16px;display:block}
+.down span{display:inline-flex}
+@media(max-width:820px){.hero .wrap>div:first-child{display:contents}.hero .h1{order:1;margin:0}.hero .sub{order:2}.hero .board{order:3}.hero .lede{order:4}.hero .cta{order:5;margin-top:0}}
+@container (max-width:640px){.s-love{white-space:nowrap;font-size:19px}}
+@media(max-width:600px){.pitch{gap:10px}.pitch .btn.minor{min-height:44px;padding:0 6px;border:0;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+ nav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:40px}}
 .setup{background:#fff4d6;color:#4a3600;border-bottom:2px solid #e8c04a;padding:10px max(5vw,16px);font-size:14px}
 footer{background:var(--wine);color:#ffe3ea;text-align:center}
 footer .big{color:#fff;font-size:clamp(30px,4vw,44px);margin-bottom:10px}
@@ -212,7 +220,7 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
     <div class="sl">
       <div class="s-text">
         <img class="s-logo" src="img/logo-sfm.png" alt="SFM Charities">
-        <h2 class="s-title"><span>100 corazones</span> <em>solidarios</em></h2>
+        <h1 class="s-title"><span>100 corazones</span> <em>solidarios</em></h1>
         <p class="s-sub">Una Navidad de esperanza, un compromiso para todo el año.</p>
         <p class="s-ribbon">Esta Navidad, cuidemos también a quienes cuidan.</p>
         <div class="s-eq" aria-label="100 donantes por 100 dólares cada uno es igual a 10,000 dólares">
@@ -227,24 +235,23 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
         <img class="p-b" src="img/foto-abuelo.jpg" alt="Adulto mayor sonriendo">
         <div class="s-qr"><img src="img/ath-qr.svg" alt="Código QR de ATH Móvil"><span><b>ATH Móvil</b>/SFMCharities<small>Escanea y dona</small></span></div>
       </div>
-      <div class="s-foot"><span class="s-love">♥ El amor no tiene temporada ♥</span><span class="s-parish">Comunidad Parroquial Nuestra Señora del Pilar</span></div>
+      <div class="s-foot"><span class="s-love"><svg class="hi" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21s-8.6-5.3-10.7-10.4C-.1 6.9 2.1 2.2 6.4 1.6 8.8 1.3 10.7 2.6 12 4.4c1.3-1.8 3.2-3.1 5.6-2.8 4.3.6 6.5 5.3 5.1 9C20.6 15.7 12 21 12 21z"/></svg> El amor no tiene temporada <svg class="hi" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21s-8.6-5.3-10.7-10.4C-.1 6.9 2.1 2.2 6.4 1.6 8.8 1.3 10.7 2.6 12 4.4c1.3-1.8 3.2-3.1 5.6-2.8 4.3.6 6.5 5.3 5.1 9C20.6 15.7 12 21 12 21z"/></svg></span><span class="s-parish">Comunidad Parroquial Nuestra Señora del Pilar</span></div>
     </div>
   </article>
   <div class="pitch">
     <a class="btn rose" href="#unete">Quiero ser un corazón solidario</a>
     <a class="btn ghost" href="#donar">Donar con ATH Móvil</a>
-    <a class="btn ghost" id="shareWa" href="#" rel="noopener">Compartir por WhatsApp</a>
-    <a class="btn ghost" href="img/cartel-100-corazones.jpg" download>Descargar cartel</a>
+    <a class="btn ghost minor" id="shareWa" href="#" rel="noopener">Compartir por WhatsApp</a>
+    <a class="btn ghost minor" href="img/cartel-100-corazones.jpg" download>Descargar cartel</a>
   </div>
-  <a class="down" href="#top">Conoce la campaña <span aria-hidden="true">↓</span></a>
+  <a class="down" href="#top">Conoce la campaña <span><svg class="ai" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3 8.5 8 13.5 13 8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 </section>
 
 <header class="band hero" id="top">
   <div class="wrap">
     <div>
-      <span class="tag">Campaña de Navidad · SFM Charities, Inc.</span>
-      <h1>100 corazones solidarios</h1>
-      <div class="sub">Una Navidad de esperanza, un compromiso para todo el año.</div>
+      <h2 class="h1">Así laten los 100 corazones</h2>
+      <div class="sub" id="asof"></div>
       <p class="lede"><b style="color:#fff">Para seguir ayudando a que nuestros adultos mayores tengan alimento y compañía.</b> Esta Navidad, cuidemos también a quienes cuidan: buscamos 100 personas o familias que aporten $100 para sostener al equipo que cocina, lleva los platos y acompaña a cada adulto mayor, y 100 corazones que sigan con nosotros todo el año.</p>
       <div class="cta">
         <a class="btn rose" href="#unete">Quiero ser un corazón solidario</a>
@@ -253,7 +260,7 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
     </div>
     <div class="board">
       <div class="grid" id="grid" role="img"></div>
-      <div class="key"><span><i style="background:var(--rose)"></i>Donativo de Navidad</span><span><i style="background:#ffb4c5"></i>Corazón mensual</span></div>
+      <div class="key"><span><i style="background:var(--rose)"></i>Donativo de Navidad</span><span><i style="background:#ffb4c5"></i>Corazón mensual</span><b id="totalHearts" style="margin-left:auto;color:#fff"></b></div>
       <div class="meters">
         <div><div class="big" id="moneyNav">$0</div><span>de $10,000 · meta urgente de Navidad</span><div class="bar"><i id="fillNav" style="width:0;background:var(--rose)"></i></div></div>
         <div><div class="big" id="countMes">0</div><span>de 100 corazones mensuales</span><div class="bar"><i id="fillMes" style="width:0;background:#ffb4c5"></i></div></div>
@@ -269,14 +276,12 @@ footer .row{font-weight:800;color:#ffb4c5;margin-bottom:18px}
     <p style="max-width:720px">Muchos de nuestros adultos mayores viven solos y no pueden cocinar. Para ellos, el plato que llega a su puerta es también la visita del día: alguien que pregunta cómo están, que escucha y que vuelve mañana. La soledad duele, y juntos podemos aliviarla.</p>
     <div class="two-up" style="margin-top:20px">
       <div class="pcard urg">
-        <span class="lbl">Inmediato: esta Navidad</span>
-        <h3>100 donantes × $100 = $10,000</h3>
+        <h3>Esta Navidad: 100 donantes × $100 = $10,000</h3>
         <p>Detrás de cada plato de comida y de cada visita hay un equipo de trabajadores comprometidos. Para que el alimento y la compañía no se detengan, hoy necesitamos tu ayuda para pagar el esfuerzo y el trabajo de quienes, día a día, acompañan a nuestros adultos mayores que viven solos.</p>
         <a class="btn rose" href="#unete" data-tipo="unico">Dar mi donativo de Navidad</a>
       </div>
       <div class="pcard perm">
-        <span class="lbl">Permanente: todo el año</span>
-        <h3>Una comunidad de corazones solidarios</h3>
+        <h3>Todo el año: una comunidad de corazones solidarios</h3>
         <p>El hambre y la soledad no terminan con la Navidad. Soñamos con 100 personas y familias que aporten $100 mensuales, o la cantidad que esté a su alcance, para que cada día llegue un plato caliente y una compañía a quien la necesita.</p>
         <a class="btn ghost" href="#unete" data-tipo="mensual" style="color:var(--rose2)">Ser un corazón mensual</a>
       </div>
@@ -481,6 +486,7 @@ const CONFIG = {
   donativosNavidad: 27,    // donativos de Navidad recibidos (cada uno enciende un corazón rosa)
   recaudadoNavidad: 3257,    // dólares recibidos para la meta de $10,000
   corazonesMensuales: 4,   // donantes mensuales confirmados
+  actualizado: "2026-12-09", // fecha de la última actualización de los contadores
   fechaLimite: "2026-12-15", // fecha límite de la meta urgente
   enlacePagoMensual: "https://buy.stripe.com/3cIcN7fEK4tq5EZ2W3eQM02",   // enlace de pago recurrente (ACH/tarjeta)
   enlacePagoUnico: "https://donate.stripe.com/3cIcN7eAG6BygjDbszeQM01",     // enlace de pago para donativo único
@@ -509,6 +515,7 @@ function render() {
   const cls = i => i < nav ? "on" : i < nav + mes ? "mo" : (mine && i === nav + mes ? "me" : "off");
   $("grid").innerHTML = Array.from({length: 100}, (_, i) => '<span class="' + cls(i) + '">' + heart + '</span>').join("");
   $("grid").setAttribute("aria-label", (nav + mes) + " de 100 corazones encendidos");
+  $("totalHearts").textContent = (nav + mes) + " de 100 corazones";
   $("moneyNav").textContent = money(CONFIG.recaudadoNavidad);
   $("countMes").textContent = CONFIG.corazonesMensuales;
   requestAnimationFrame(() => {
@@ -519,6 +526,8 @@ function render() {
   $("deadline").textContent = dias > 0 ? "Faltan " + dias + " días para la meta de Navidad." : "La meta de Navidad cerró; los corazones mensuales siguen abiertos todo el año.";
 }
 render();
+{ const [y, m, d] = CONFIG.actualizado.split("-").map(Number);
+  $("asof").textContent = "Actualizado al " + new Date(y, m - 1, d).toLocaleDateString("es-PR", {day: "numeric", month: "long", year: "numeric"}) + ". Cada corazón encendido es una persona o familia que ya dijo sí."; }
 $("shareWa").href = "https://wa.me/?text=" + encodeURIComponent("100 corazones solidarios: esta Navidad, cuidemos también a quienes cuidan. Dona a SFM Charities con ATH Móvil (/SFMCharities) o hazte corazón mensual. " + CONFIG.urlPagina);
 
 $("tiers").innerHTML = TIERS.map(t => '<button type="button" data-m="' + t.m + '">' + heart +
