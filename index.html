@@ -523,7 +523,7 @@ function render() {
     $("fillMes").style.width = Math.min(100, CONFIG.corazonesMensuales) + "%";
   });
   const fin = new Date(CONFIG.fechaLimite + "T23:59:59"), dias = Math.ceil((fin - new Date()) / 864e5);
-  $("deadline").textContent = dias > 0 ? (dias === 1 ? "Falta 1 día" : "Faltan " + dias + " días") + " para la meta de Navidad: seguimos hasta el Día de Reyes, 6 de enero." : "La meta de Navidad cerró; los corazones mensuales siguen abiertos todo el año.";
+  $("deadline").textContent = dias > 0 ? "Nuestra Navidad boricua es larga y generosa: seguimos sumando corazones hasta el Día de Reyes, 6 de enero. " + (dias === 1 ? "¡Falta 1 día!" : "Faltan " + dias + " días.") : "Gracias por esta Navidad llena de corazones. La meta de Navidad cerró el Día de Reyes; los corazones mensuales siguen abiertos todo el año.";
 }
 render();
 { const [y, m, d] = CONFIG.actualizado.split("-").map(Number);
